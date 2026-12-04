@@ -18,7 +18,7 @@
     "@vee-validate/rules": "^4.15.1",
     "bootstrap": "^5.3.9",
     "dayjs": "^1.11.23",
-    "nuxt": "^4.6.4",
+    "nuxt": "^4.7.1",
     "pinia": "^4.1.0",
     "sweetalert2": "^11.26.25",
     "swiper": "^12.2.0",
@@ -32,6 +32,9 @@
     "sass": "^1.108.2"
   },
   "overrides": {
+    "@mapbox/node-pre-gyp": {
+      "tar": "^8.0.2"
+    },
     "readdir-glob": {
       "minimatch": "^11.0.1"
     }
